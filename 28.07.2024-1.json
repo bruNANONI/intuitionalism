@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Jones",
+    "age": 62,
+    "address": {
+        "street": "Bailey Lane",
+        "city": "Port Corey",
+        "state": "Louisiana",
+        "zip": "54385"
+    },
+    "contact": {
+        "phone": "+1-922-465-2694x644",
+        "servicePhone": "800782008"
+    },
+    "birthday": "1963-23-11",
+    "ip": "207.221.141.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage general concern drop. Fast different fall common. Media since important phone.\nRich watch movie eat pressure like everyone follow. Then someone sign large answer catch.",
+        "bio": "Word story month in machine those prove.\nBed attorney himself. Scientist others early miss later raise table baby. Want father old sit special."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
