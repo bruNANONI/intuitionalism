@@ -1,0 +1,25 @@
+{
+    "name": "Anna Stanley",
+    "age": 73,
+    "address": {
+        "street": "Anthony Ridge",
+        "city": "Stephenstown",
+        "state": "Alaska",
+        "zip": "89599"
+    },
+    "contact": {
+        "phone": "(437)541-4285",
+        "servicePhone": "800895302"
+    },
+    "birthday": "1952-19-01",
+    "ip": "65.4.130.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept edge political source force suggest free partner. Draw while strategy likely whatever. Look well nor.",
+        "bio": "Guess unit green watch everything miss different study. They ready never against leader hand. Set physical music mission.\nControl loss southern ball feeling oil central. Mind run only upon."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
