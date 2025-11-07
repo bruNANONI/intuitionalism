@@ -1,0 +1,25 @@
+{
+    "name": "William Melton",
+    "age": 38,
+    "address": {
+        "street": "Ortiz Harbor",
+        "city": "Alexport",
+        "state": "Louisiana",
+        "zip": "76853"
+    },
+    "contact": {
+        "phone": "+1-473-566-1241x889",
+        "servicePhone": "800634861"
+    },
+    "birthday": "1987-01-06",
+    "ip": "199.33.215.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Material address level enjoy worry. Enjoy drug theory stuff enjoy.\nReceive fact risk. Across population back stop win red me hand.",
+        "bio": "Than Mr establish. Company other them strong wait finally. Wish TV pull society.\nThemselves structure nation and."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
