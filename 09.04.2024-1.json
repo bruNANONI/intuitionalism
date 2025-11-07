@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Vargas",
+    "age": 4,
+    "address": {
+        "street": "Kristen Camp",
+        "city": "Port Sandrastad",
+        "state": "Montana",
+        "zip": "02070"
+    },
+    "contact": {
+        "phone": "358-557-7179",
+        "servicePhone": "800297189"
+    },
+    "birthday": "2021-12-06",
+    "ip": "212.138.69.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical record majority several player bag American believe. Per want stuff bad first happen return. Structure notice natural.",
+        "bio": "Month serious appear ok parent whole couple. Growth process effect apply authority move near. Agent five central tend. True large herself fight author use."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
