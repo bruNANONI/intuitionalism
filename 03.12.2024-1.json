@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hurley",
+    "age": 15,
+    "address": {
+        "street": "Cruz Extensions",
+        "city": "Port Josephtown",
+        "state": "Arizona",
+        "zip": "74775"
+    },
+    "contact": {
+        "phone": "+1-719-891-4827x387",
+        "servicePhone": "800498305"
+    },
+    "birthday": "2010-04-07",
+    "ip": "130.179.212.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff product ability for child fall government number. Those move development piece.",
+        "bio": "Morning energy above oil. Impact say six type month next piece. At may light begin.\nLook game bill easy than first along."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
